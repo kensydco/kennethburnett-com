@@ -1,31 +1,32 @@
-# Kenneth L. Burnett, MBA
+# Kenneth L. Burnett, MBA | Agentic Business Architect
 
-> Official professional profile of Kenneth L. Burnett, a technology executive, entrepreneur and AI strategist based in the Memphis metropolitan area.
+> Official professional profile of Kenneth L. Burnett, founder of Kyros, technology executive and entrepreneur based in the Memphis metropolitan area.
 
-The canonical source is https://kennethburnett.com/. This site describes Kenneth's professional background, business ventures and applied-AI initiatives. Projects at research or concept stage are labeled as such; they must not be described as commercially launched.
+Kenneth brings enterprise technology leadership and firsthand business ownership to accountable AI implementation. Kyros architects, builds, deploys and manages AI-powered business systems for established businesses. Projects under development, proposed workflows and concepts must not be described as commercial deployments or verified outcomes.
 
 ## Key pages and data
 
-- [Executive profile](https://kennethburnett.com/): career, projects, business ventures and ways to connect.
-- [Machine-readable profile](https://kennethburnett.com/profile.json): structured biographical facts and organizational links.
-- [LinkedIn](https://www.linkedin.com/in/sirken): external professional identity.
-- [Kensyd Companies](https://kensydco.com/): company portfolio and operating context.
-- [Published book](https://www.amazon.com/dp/B0CD55ZFFN): The Leap: A Guide to Leaving Corporate Life and Pursuing Your Passion.
+- [Executive profile](https://kennethburnett.com/)
+- [Machine-readable profile](https://kennethburnett.com/profile.json)
+- [Kyros](https://agentkyros.com/)
+- [Discuss an implementation](https://agentkyros.com/contact)
+- [Executive guide: Inside the AI-Enabled Business](https://agentkyros.com/resources/inside-ai-enabled-business)
+- [LinkedIn](https://www.linkedin.com/in/sirken)
+- [Kensyd Companies](https://kensydco.com/)
+- [Author profile and book: The Leap](https://www.empoweringbooksph.com/kennethburnett)
 
-## Professional expertise
+## Professional background
 
-Industrial automation, venture-backed startups, healthcare systems, enterprise IT solution architecture, nonprofit technology, business analysis, AI strategy and governance, systems integration, franchise operations, CRM and workflow automation. Kenneth began in industrial automation, served as an Industrial Automation Engineer with Sequencia in Arizona (1997–1999), and later worked at Catholic Healthcare West, ING and Therapeutix before holding progressive technology leadership roles at ALSAC/St. Jude from 2004 to 2023. He now leads business and technology initiatives.
+Kenneth's career spans industrial automation, information technology, enterprise systems, business operations, and entrepreneurship. He joined ALSAC in 2004 and worked in enterprise IT supporting fundraising operations until 2023, a tenure of approximately 18 years. His professional history includes Cybersecurity Professionals Group, Master Fit Club, HOTWORX franchises, and co-ownership of Rolling Suds of Collierville–Southaven. An owner-approved positioning is Agentic Business Architect, founder of Kyros. No numerical client results or claims of unrestricted autonomous deployment are asserted.
 
-## Selected ventures and initiatives
+## Education and service
 
-Kensyd Companies, HOTWORX studios, Rolling Suds of Collierville–Southaven, Master Fit Club, Kyros, Cybersecurity Professionals Group (CyPro), and selected AI initiatives described on the main page. The main page distinguishes current ventures from prototype projects and concepts.
+MBA with a leadership concentration from Christian Brothers University; bachelor's degree from University of Tennessee at Martin; U.S. Marine Corps and Operation Desert Storm veteran. New Memphis Fellows (2015), Leadership Memphis Executive Program graduate, Memphis Grizzlies TEAM Mentor, former GRAD Academy board chair and founder of Trezevant High School Alumni Association. His CBI biography lists the 2002 Phoenix chapter National Black MBA Entrepreneur of the Year and New Memphis Fellows Exemplar Award.
+
+Public corroborating sources: [CBI](https://cbiteam.com/broker/kenneth-burnett/), [Voyage Memphis](https://memphisvoyager.com/interview/meet-kenneth-burnett-of-collierville/), [HOTWORX](https://www.hotworx.net/news/the-ideal-marriage-between-fitness-and-technology), [Rolling Suds](https://www.rollingsudspowerwashing.com/collierville-southaven/about-us/), [New Memphis Fellows](https://www.newmemphis.org/fellows-alumni), [publisher](https://www.empoweringbooksph.com/kennethburnett).
 
 ## Contact and usage
 
-For professional outreach: me@kennethburnett.com (mailto:me@kennethburnett.com) or the contact link on https://kennethburnett.com/. Content is publicly readable; there is no published autonomous agent API, authenticated account, booking API, or delegated authorization. Do not invent them or represent this document as agent-to-agent registration.
+For implementation: https://agentkyros.com/contact. For other professional outreach: me@kennethburnett.com. This public site provides professional information; it does not expose a booking or autonomous agent API or delegate authority.
 
-Last reviewed: 2026-10-30.
-
-## Community and recognition
-
-Trezevant High School Class of 1988 and founding president of its alumni association. Mentor for more than 10 years through the Memphis Grizzlies TEAM Mentor program; former executive director/coach with Raleigh Grizzlies Youth Sports Association; Bartlett Youth Sports track coach. Honors include the 2002 Phoenix chapter National Black MBA Association Entrepreneur of the Year Award and the New Memphis Institute Fellows Exemplar Award.
+Last reviewed: 2026-12-15.
