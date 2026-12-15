@@ -5,11 +5,11 @@ Source repository: https://github.com/kensydco/kennethburnett-com
 
 ## Purpose and editorial direction
 
-Premium public profile of Kenneth L. Burnett, MBA, emphasizing enterprise IT leadership, entrepreneurship, cybersecurity, AI strategy and governance. Deep navy, warm ivory and muted brass; actual photographs supplied by Kenneth; verified accomplishments and authentic project-stage language. Avoid generic AI marketing claims, fabricated metrics, unrelated brands and unlaunched products described as completed.
+Premium public profile of Kenneth L. Burnett, MBA, positioned as Agentic Business Architect and founder of Kyros: enterprise technology leadership, business ownership, accountable AI implementation and production delivery. Deep navy, warm ivory and muted brass; actual photographs supplied by Kenneth; corroborated accomplishments and conservative project-stage language. Existing photos are unchanged. Avoid generic AI marketing claims, fabricated metrics, unrelated brands and unlaunched products described as completed.
 
 ## Source of truth
 
-- Owner-provided professional resumes and project directions, through October 2026.
+- Owner-provided professional resumes and project directions, through October 2026; owner approved implementation-first positioning on 2026-12-15. Public biographical sources are linked in llms.txt. Exact unsupported performance and mentorship-duration claims are omitted; earlier career titles/dates are generalized pending supporting records.
 - LinkedIn identity: https://www.linkedin.com/in/sirken
 - Original authorship and book title: *The Leap: A Guide to Leaving Corporate Life and Pursuing Your Passion*.
 - Kensyd portfolio and original brand assets: https://kensydco.com/
@@ -40,3 +40,7 @@ Premium public profile of Kenneth L. Burnett, MBA, emphasizing enterprise IT lea
 ## Release validation
 
 On 2026-10-30, checked externally: root, robots, sitemap, profile.json and both full-resolution AVIF portraits returned HTTP 200; JSON-LD parsed; all 11 internal image assets returned HTTP 200. Cloudflare Pages reported a successful production deployment. Browser screenshot QA at desktop/tablet/mobile breakpoints remains recommended for visual composition and accessibility; deployment status does not substitute for it.
+
+## 2026-12-15 brand refresh
+
+Updated hero, founder emphasis, implementation CTA, metadata, structured profile and llms.txt. No portrait files changed. No social posts or marketing actions. The new content distinguishes operating experience from unverified project milestones and client outcomes.

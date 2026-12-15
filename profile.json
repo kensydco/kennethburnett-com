@@ -15,11 +15,12 @@
       "caption": "Kenneth L. Burnett executive portrait"
     },
     "jobTitle": [
+      "Agentic Business Architect",
+      "Founder, Kyros",
       "Technology Executive",
-      "Entrepreneur",
-      "AI Strategist"
+      "Entrepreneur"
     ],
-    "description": "Technology executive and entrepreneur with over 30 years across industrial automation, venture-backed startups, healthcare systems, nonprofit technology, franchises and applied AI.",
+    "description": "Agentic Business Architect and business owner with three decades of technology and operating experience, focused on accountable AI implementation through Kyros.",
     "knowsAbout": [
       "Enterprise IT solution architecture",
       "Information technology operations",
@@ -35,7 +36,11 @@
       "Franchise operations",
       "Nonprofit technology",
       "Entrepreneurship",
-      "Applied artificial intelligence"
+      "Applied artificial intelligence",
+      "AI implementation",
+      "Production AI deployment",
+      "Agent deployment",
+      "Business systems"
     ],
     "homeLocation": {
       "@type": "Place",
@@ -51,15 +56,11 @@
         "name": "University of Tennessee at Martin"
       }
     ],
-    "founder": [
-      {
-        "@id": "https://kennethburnett.com/#kensyd"
-      }
-    ],
     "sameAs": [
       "https://www.linkedin.com/in/sirken",
       "https://memphisvoyager.com/interview/meet-kenneth-burnett-of-collierville/",
-      "https://www.empoweringbooksph.com/kennethburnett"
+      "https://www.empoweringbooksph.com/kennethburnett",
+      "https://cbiteam.com/broker/kenneth-burnett/"
     ],
     "subjectOf": [
       {
@@ -70,9 +71,31 @@
     "award": [
       "2002 Entrepreneur of the Year — Phoenix Chapter, National Black MBA Association",
       "New Memphis Institute Fellows Exemplar Award"
+    ],
+    "affiliation": [
+      {
+        "@id": "https://kennethburnett.com/#kensyd"
+      },
+      {
+        "@id": "https://agentkyros.com/#organization"
+      }
     ]
   },
   "isPartOf": {
     "@id": "https://kennethburnett.com/#website"
-  }
+  },
+  "dateModified": "2026-12-15",
+  "name": "Kenneth L. Burnett, MBA | Agentic Business Architect",
+  "description": "Kenneth L. Burnett brings enterprise technology leadership and business ownership to accountable AI implementation through Kyros.",
+  "about": [
+    {
+      "@type": "Organization",
+      "@id": "https://agentkyros.com/#organization",
+      "name": "Kyros",
+      "url": "https://agentkyros.com/",
+      "founder": {
+        "@id": "https://kennethburnett.com/#person"
+      }
+    }
+  ]
 }
