@@ -44,3 +44,9 @@ On 2026-10-30, checked externally: root, robots, sitemap, profile.json and both 
 ## 2026-12-15 brand refresh
 
 Updated hero, founder emphasis, implementation CTA, metadata, structured profile and llms.txt. No portrait files changed. No social posts or marketing actions. The new content distinguishes operating experience from unverified project milestones and client outcomes.
+
+## December 15, 2026 editorial redesign
+
+The site now has a dedicated home, professional profile, selected work and insights page. A restrained charcoal, ivory, sage and muted brass editorial system carries the personal brand, with Kyros teal used for the executive guide. All previously approved portrait files are unchanged. The attached warm-toned Kyros portrait concept is reference only; it is not published.
+
+The profile presents career and credentials in narrative form followed by the career history, experience in business ownership, community service and public source links. Selected work retains all 13 project entries and current development-status labels. No case results, credentials or affiliations were invented. Use the shared stylesheet and navigation script; no new hosting, marketing, or paid services. See the site pages and machine-readable metadata for canonical routes.
