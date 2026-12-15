@@ -6,7 +6,10 @@ Kenneth brings enterprise technology leadership and firsthand business ownership
 
 ## Key pages and data
 
-- [Executive profile](https://kennethburnett.com/)
+- [Home](https://kennethburnett.com/)
+- [Professional profile and sources](https://kennethburnett.com/profile/)
+- [Selected work and project status](https://kennethburnett.com/work/)
+- [Insights and published work](https://kennethburnett.com/insights/)
 - [Machine-readable profile](https://kennethburnett.com/profile.json)
 - [Kyros](https://agentkyros.com/)
 - [Discuss an implementation](https://agentkyros.com/contact)
