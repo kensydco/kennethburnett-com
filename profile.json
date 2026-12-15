@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
-  "url": "https://kennethburnett.com/",
+  "url": "https://kennethburnett.com/profile/",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://kennethburnett.com/#person",
@@ -85,7 +85,7 @@
     "@id": "https://kennethburnett.com/#website"
   },
   "dateModified": "2026-12-15",
-  "name": "Kenneth L. Burnett, MBA | Agentic Business Architect",
+  "name": "Kenneth L. Burnett, MBA | Professional Profile",
   "description": "Kenneth L. Burnett brings enterprise technology leadership and business ownership to accountable AI implementation through Kyros.",
   "about": [
     {
